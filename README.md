@@ -1,1 +1,1 @@
-This project is designed for the e-commerce site front-end design using CSS
+This project is a replica of the Amazon website's HomePage using only HTML and CSS
